@@ -12,7 +12,7 @@
 ---
 
 ### Engineering Philosophy
-The bottleneck in AI is no longer model capability—it is **systems engineering**. Most prototypes break on naive chunking, unpartitioned vector stores, unvalidated tool calls, and brittle real-time backends. Over 7+ years spanning **mobile architecture, distributed WebRTC/WebSocket platforms, edge computer vision, custom PCB/hardware integration, and multi-tenant agentic AI**, I design full-lifecycle systems where reliability, latency, and clean ownership hold.
+The bottleneck in AI is no longer model capability it is **systems engineering**. Most prototypes break on naive chunking, unpartitioned vector stores, unvalidated tool calls, and brittle real-time backends. Over 7+ years spanning **mobile architecture, distributed WebRTC/WebSocket platforms, edge computer vision, custom PCB/hardware integration, and multi-tenant agentic AI**, I design full-lifecycle systems where reliability, latency, and clean ownership hold.
 
 ---
 
